@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: cs-quiz
+  h2:
+    console:
+      enabled: true          # 웹에서 DB를 볼 수 있는 콘솔 활성화
+      path: /h2-console      # 콘솔 접속 주소: http://localhost:8080/h2-console
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:file:~/cs-db;AUTO_SERVER=TRUE
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update       # 우리가 짠 Java 코드를 보고 테이블을 알아서 만들어줌
+    show-sql: true           # 실행되는 SQL 쿼리를 터미널에 예쁘게 출력
+    properties:
+      hibernate:
+        format_sql: true     # SQL을 한 줄이 아니라 여러 줄로 가독성 있게 출력
